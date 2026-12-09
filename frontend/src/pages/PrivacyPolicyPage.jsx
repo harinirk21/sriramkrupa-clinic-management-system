@@ -4,13 +4,13 @@ import { Link } from 'react-router-dom'
 import BackButton from '../components/BackButton.jsx'
 
 const SECTIONS = [
-  { icon: 'info', title: 'Introduction', content: 'At Deepthi Hospitals, we recognize the importance of your privacy. This Privacy Policy describes our practices regarding the collection, use, and protection of your personal and medical information when you use our services.' },
+  { icon: 'info', title: 'Introduction', content: 'At Sriramkrupa Clinic, we recognize the importance of your privacy. This Privacy Policy describes our practices regarding the collection, use, and protection of your personal and medical information when you use our services.' },
   { icon: 'database', title: 'Information We Collect', content: 'We collect personal identification information (name, email, phone, address), medical history and records, appointment and billing data, and usage data from our digital platforms. All data is collected with your explicit consent.' },
   { icon: 'manage_accounts', title: 'How We Use Your Information', content: 'Your information is used to provide and improve healthcare services, process appointments and billing, communicate important health updates, comply with legal and regulatory requirements, and enhance patient safety.' },
   { icon: 'lock', title: 'Data Security', content: 'We implement industry-standard security measures including encryption, secure servers, access controls, and regular audits. Medical records are stored in compliance with applicable healthcare data protection regulations.' },
   { icon: 'share', title: 'Third-Party Sharing', content: 'We do not sell your personal data. We may share information with treating physicians, insurance providers (with consent), regulatory authorities as required by law, and technology partners under strict confidentiality agreements.' },
-  { icon: 'verified_user', title: 'Your Rights', content: 'You have the right to access, correct, or delete your personal data. You may withdraw consent at any time. To exercise these rights, contact our Data Protection Officer at privacy@deepthihospitals.com.' },
-  { icon: 'contact_mail', title: 'Contact Us', content: 'For privacy-related queries, contact our Data Protection Officer at privacy@deepthihospitals.com or visit our hospital at 123 Health Ave, Medical District. We respond to all requests within 30 days.' },
+  { icon: 'verified_user', title: 'Your Rights', content: 'You have the right to access, correct, or delete your personal data. You may withdraw consent at any time. To exercise these rights, contact our Data Protection Officer at privacy@sriramkrupaclinic.com.' },
+  { icon: 'contact_mail', title: 'Contact Us', content: 'For privacy-related queries, contact our Data Protection Officer at privacy@sriramkrupaclinic.com or visit our clinic at 123 Health Ave, Medical District. We respond to all requests within 30 days.' },
 ]
 
 export default function PrivacyPolicyPage() {

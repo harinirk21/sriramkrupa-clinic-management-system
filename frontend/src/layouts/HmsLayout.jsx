@@ -59,7 +59,7 @@ function ProfileDropdown({ user, role, onLogout, dashboardPath }) {
               </div>
               <div>
                 <p className="text-sm font-bold text-slate-900">{user.name}</p>
-                <p className="text-xs text-slate-500">{user.email || `${role.toLowerCase()}@deepthihospitals.com`}</p>
+                <p className="text-xs text-slate-500">{user.email || `${role.toLowerCase()}@sriramkrupaclinic.com`}</p>
               </div>
             </div>
           </div>
@@ -252,7 +252,7 @@ function SidebarContent({ nav, onClose, role, onLogout }) {
       <div className="p-5 border-b border-slate-200 flex items-center gap-3">
         <Logo variant="icon" height={40} />
         <div>
-          <p className="text-slate-900 text-base font-extrabold leading-none tracking-tight">Deepthi Hospitals</p>
+          <p className="text-slate-900 text-base font-extrabold leading-none tracking-tight">Sriramkrupa Clinic</p>
           <p className="text-[10px] text-slate-500 font-bold uppercase tracking-widest mt-0.5">HMS {role} Panel</p>
         </div>
       </div>
@@ -290,7 +290,7 @@ export default function HmsLayout({ nav, role, loginPath }) {
   const storedUser = (() => { try { return JSON.parse(localStorage.getItem('hms-user') || '{}') } catch { return {} } })()
   const user = {
     name: storedUser.name || (role === 'Admin' ? 'Administrator' : role === 'Doctor' ? 'Dr. Deepthi K.' : 'Sarah Jenkins'),
-    email: storedUser.email || `${role.toLowerCase()}@deepthihospitals.com`,
+    email: storedUser.email || `${role.toLowerCase()}@sriramkrupaclinic.com`,
   }
 
   const dashboardPath = nav[0]?.to || '/hms/admin/dashboard'

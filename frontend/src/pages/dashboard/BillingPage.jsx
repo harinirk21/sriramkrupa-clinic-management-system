@@ -42,7 +42,7 @@ export default function BillingPage() {
       key: order.key_id,
       amount: order.amount,
       currency: order.currency || 'INR',
-      name: 'Deepthi Hospitals',
+      name: 'Sriramkrupa Clinic',
       description: inv.desc,
       order_id: order.order_id,
       handler: async (response) => {

@@ -42,7 +42,7 @@ export default function HmsForgotPassword() {
               <span className="material-symbols-outlined text-[16px]">arrow_back</span>
               Back to Login
             </Link>
-            <a href="mailto:it@deepthihospitals.com"
+            <a href="mailto:it@sriramkrupaclinic.com"
               className="bg-[#0f4b80] hover:bg-[#0f4b80]/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all shadow-sm">
               Contact Support
             </a>
@@ -75,7 +75,7 @@ export default function HmsForgotPassword() {
                     <div className="relative group">
                       <span className="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-[#0f4b80] transition-colors text-xl">mail</span>
                       <input {...register('email')} type="email"
-                        placeholder="your@deepthihospitals.com"
+                        placeholder="your@email.com"
                         className="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 bg-slate-50 text-slate-900 focus:ring-4 focus:ring-[#0f4b80]/10 focus:border-[#0f4b80] outline-none transition-all text-sm font-medium placeholder:text-slate-400" />
                     </div>
                     {errors.email && <p className="text-red-500 text-xs ml-1">{errors.email.message}</p>}

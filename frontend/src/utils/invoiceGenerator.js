@@ -47,9 +47,9 @@ export function downloadInvoice({ invoiceId, date, description, amount, status, 
 <body>
 <div class="header">
   <div class="brand">
-    <div class="brand-name">Deepthi Hospitals</div>
-    <div class="brand-sub">Compassionate Care · Advanced Medicine</div>
-    <div style="font-size:11px;color:#64748b;margin-top:6px;">123 Health Avenue, Hyderabad — 500001<br/>Tel: 1-800-DEEPTHI · billing@deepthihospitals.com</div>
+    <div class="brand-name">Sriramkrupa Clinic</div>
+    <div class="brand-sub">Clinic Management System</div>
+    <div style="font-size:11px;color:#64748b;margin-top:6px;">123 Health Avenue, Hyderabad — 500001<br/>Tel: +91 40 2355 6789 · billing@sriramkrupaclinic.com</div>
   </div>
   <div class="invoice-meta">
     <h2>INVOICE</h2>
@@ -99,8 +99,8 @@ export function downloadInvoice({ invoiceId, date, description, amount, status, 
 
 <div class="footer">
   <div>
-    <p>Thank you for choosing Deepthi Hospitals.</p>
-    <p style="margin-top:4px;">For queries: billing@deepthihospitals.com</p>
+    <p>Thank you for choosing Sriramkrupa Clinic.</p>
+    <p style="margin-top:4px;">For queries: billing@sriramkrupaclinic.com</p>
   </div>
   ${status === 'Paid' ? '<div class="paid-stamp">PAID</div>' : ''}
 </div>

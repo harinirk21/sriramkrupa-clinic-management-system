@@ -64,7 +64,7 @@ export default function HmsResetPassword() {
               <span className="material-symbols-outlined text-[16px]">arrow_back</span>
               Back to Login
             </Link>
-            <a href="mailto:it@deepthihospitals.com"
+            <a href="mailto:it@sriramkrupaclinic.com"
               className="bg-[#0f4b80] hover:bg-[#0f4b80]/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all shadow-sm">
               Contact Support
             </a>

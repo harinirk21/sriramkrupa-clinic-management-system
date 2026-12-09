@@ -135,7 +135,7 @@ export default function DoctorProfilePage() {
                     <h2 className="text-xl font-bold mb-4">Professional Experience</h2>
                     <div className="space-y-6">
                       {[
-                        { title: `Senior ${doctor.specialty}`, org: 'Deepthi Hospitals, Main Branch', period: '2020 – Present' },
+                        { title: `Senior ${doctor.specialty}`, org: 'Sriramkrupa Clinic, Main Branch', period: '2020 – Present' },
                         { title: doctor.specialty, org: 'City Medical Centre', period: '2016 – 2020' },
                       ].map((exp, i) => (
                         <div key={i} className="relative pl-8 before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-0 before:w-0.5 before:bg-[#0f4b80]/20">

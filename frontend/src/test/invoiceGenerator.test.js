@@ -35,4 +35,15 @@ describe('invoiceGenerator', () => {
     generateInvoice(bill, patient)
     expect(document.createElement).toHaveBeenCalledWith('iframe')
   })
+
+  it('prints Sriramkrupa Clinic branding on invoices', async () => {
+    const { generateInvoice } = await import('../utils/invoiceGenerator.js')
+    generateInvoice({
+      invoiceId: 'BILL-002', date: '14 Mar 2026', description: 'Consultation',
+      amount: 1500, status: 'Paid',
+    })
+
+    expect(mockDoc.write).toHaveBeenCalledWith(expect.stringContaining('Sriramkrupa Clinic'))
+    expect(mockDoc.write).toHaveBeenCalledWith(expect.stringContaining('billing@sriramkrupaclinic.com'))
+  })
 })

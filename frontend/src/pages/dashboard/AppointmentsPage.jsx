@@ -21,7 +21,7 @@ function openRazorpayForAppt(appt, onSuccess) {
     key: import.meta.env.VITE_RAZORPAY_KEY_ID || '',
     amount: fee * 100,
     currency: 'INR',
-    name: 'Deepthi Hospitals',
+    name: 'Sriramkrupa Clinic',
     description: `Consultation — ${appt.doctorName}`,
     handler: (response) => {
       onSuccess(appt.id, response.razorpay_payment_id)

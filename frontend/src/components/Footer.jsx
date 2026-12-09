@@ -48,7 +48,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto px-6 md:px-12 pt-6 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-slate-400">
-        <span>© 2026 Deepthi Hospitals Group. All rights reserved.</span>
+        <span>© 2026 Sriramkrupa Clinic. All rights reserved.</span>
         <div className="flex gap-4">
           <Link to="/privacy" className="hover:text-[#0F4C81] transition-colors">Privacy Policy</Link>
           <Link to="/terms" className="hover:text-[#0F4C81] transition-colors">Terms & Conditions</Link>

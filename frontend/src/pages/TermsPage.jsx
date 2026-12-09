@@ -4,13 +4,13 @@ import { Link } from 'react-router-dom'
 import BackButton from '../components/BackButton.jsx'
 
 const SECTIONS = [
-  { icon: 'gavel', title: '1. Acceptance of Terms', content: 'By accessing or using Deepthi Hospitals\' services, website, or patient portal, you agree to be bound by these Terms and Conditions. If you do not agree, please discontinue use of our services immediately.' },
-  { icon: 'medical_services', title: '2. Medical Services', content: 'Deepthi Hospitals provides healthcare services through qualified medical professionals. Information on our website is for general informational purposes only and does not constitute medical advice. Always consult a qualified physician for medical decisions.' },
+  { icon: 'gavel', title: '1. Acceptance of Terms', content: 'By accessing or using Sriramkrupa Clinic\'s services, website, or patient portal, you agree to be bound by these Terms and Conditions. If you do not agree, please discontinue use of our services immediately.' },
+  { icon: 'medical_services', title: '2. Medical Services', content: 'Sriramkrupa Clinic provides healthcare services through qualified medical professionals. Information on our website is for general informational purposes only and does not constitute medical advice. Always consult a qualified physician for medical decisions.' },
   { icon: 'person', title: '3. User Obligations', content: 'You agree to provide accurate personal and medical information, maintain the confidentiality of your account credentials, use our services only for lawful purposes, and not attempt to access other patients\' records or disrupt our systems.' },
   { icon: 'calendar_today', title: '4. Appointments & Cancellations', content: 'Appointments must be cancelled at least 24 hours in advance. Repeated no-shows may result in restrictions on future bookings. Emergency appointments are subject to availability and clinical priority.' },
-  { icon: 'payments', title: '5. Billing & Payments', content: 'Patients are responsible for all charges incurred. Insurance claims are processed on a best-effort basis. Deepthi Hospitals is not liable for insurance denials. Payment plans are available upon request.' },
-  { icon: 'balance', title: '6. Limitation of Liability', content: 'Deepthi Hospitals shall not be liable for indirect, incidental, or consequential damages arising from the use of our services. Our liability is limited to the amount paid for the specific service in question.' },
-  { icon: 'public', title: '7. Governing Law', content: 'These Terms are governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts in the city where Deepthi Hospitals is headquartered.' },
+  { icon: 'payments', title: '5. Billing & Payments', content: 'Patients are responsible for all charges incurred. Insurance claims are processed on a best-effort basis. Sriramkrupa Clinic is not liable for insurance denials. Payment plans are available upon request.' },
+  { icon: 'balance', title: '6. Limitation of Liability', content: 'Sriramkrupa Clinic shall not be liable for indirect, incidental, or consequential damages arising from the use of our services. Our liability is limited to the amount paid for the specific service in question.' },
+  { icon: 'public', title: '7. Governing Law', content: 'These Terms are governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts in the city where Sriramkrupa Clinic is headquartered.' },
   { icon: 'update', title: '8. Changes to Terms', content: 'We reserve the right to modify these Terms at any time. Changes will be posted on this page with an updated date. Continued use of our services after changes constitutes acceptance of the new Terms.' },
 ]
 

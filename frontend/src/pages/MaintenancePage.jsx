@@ -87,7 +87,7 @@ export default function MaintenancePage() {
 
             {/* CTA */}
             <a
-              href="mailto:support@deepthihospitals.com"
+              href="mailto:support@sriramkrupaclinic.com"
               className="w-full flex items-center justify-center gap-2 px-6 py-3 bg-[#0f4b80] text-white text-sm font-semibold rounded-xl hover:bg-[#0d3f6e] active:scale-[0.98] transition-all shadow-lg shadow-blue-900/25"
             >
               <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -101,7 +101,7 @@ export default function MaintenancePage() {
 
           {/* Footer */}
           <div className="border-t border-slate-100 px-10 py-4 flex items-center justify-between bg-slate-50/60">
-            <p className="text-xs text-slate-400">© {new Date().getFullYear()} Deepthi Hospitals</p>
+            <p className="text-xs text-slate-400">© {new Date().getFullYear()} Sriramkrupa Clinic</p>
             <div className="flex gap-4">
               <a href="#" aria-label="Facebook" className="text-slate-300 hover:text-[#0f4b80] transition-colors">
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">

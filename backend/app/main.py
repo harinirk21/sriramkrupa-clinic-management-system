@@ -65,8 +65,8 @@ _docs = "/docs"
 _redoc = None
 
 app = FastAPI(
-    title="Deepthi Hospitals API",
-    description="Production-grade Hospital Management System API",
+    title="Sriramkrupa Clinic Management System API",
+    description="Clinic Management System API",
     version="1.0.0",
     lifespan=lifespan,
     docs_url=_docs,

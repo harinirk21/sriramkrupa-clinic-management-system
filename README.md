@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="frontend/public/logo.svg-removebg-preview.png" alt="Deepthi Hospitals" height="80" />
+  <img src="frontend/public/sriramkrupa-clinic-logo.svg" alt="Sriramkrupa Clinic" height="80" />
 
-  <h1>Deepthi Hospital Management System</h1>
+  <h1>Sriramkrupa Clinic Management System</h1>
 
   <p>A production-grade, open-source hospital management platform built with React and FastAPI.<br/>
   Covers a full public-facing hospital website, patient portal, and a multi-role staff HMS portal with real payment processing.</p>
@@ -35,8 +35,6 @@
 ---
 
 ## Screenshots
-
-> **Live demo →** [deepthihospitals.vercel.app](https://deepthihospitals.vercel.app)
 
 <div align="center">
 
@@ -75,7 +73,7 @@
 
 ## Overview
 
-Deepthi Hospital Management System is a full-stack, multi-tenant platform designed to digitise and centralise hospital operations. It provides three distinct portals — a public patient-facing website, a patient self-service dashboard, and an internal HMS portal — all backed by a single async REST API.
+Sriramkrupa Clinic Management System is a full-stack, multi-tenant platform designed to digitise and centralise clinic operations. It provides three distinct portals — a public patient-facing website, a patient self-service dashboard, and an internal clinic management portal — all backed by a single async REST API.
 
 The system handles real-world workflows including appointment booking with live payments via Razorpay, doctor queue management, prescription writing, lab order management, bed allocation, inventory tracking, and multi-role staff access control.
 
@@ -198,11 +196,9 @@ hospital-management-platform/
 │
 ├── frontend/                          # React + Vite application
 │   ├── public/                        # Static assets
-│   │   ├── logo.svg-removebg-preview.png
-│   │   ├── logo-dark.svg-removebg-preview.png
-│   │   ├── logo-white.svg-removebg-preview.png
-│   │   ├── logo-icon.svg-removebg-preview.png
-│   │   └── favicon.svg-removebg-preview.png
+│   │   ├── sriramkrupa-clinic-logo.svg
+│   │   ├── sriramkrupa-clinic-logo-white.svg
+│   │   └── sriramkrupa-clinic-mark.svg
 │   ├── src/
 │   │   ├── App.jsx                    # Root router
 │   │   ├── main.jsx                   # Entry point

@@ -21,7 +21,7 @@ export default function HomePage() {
       <section className="max-w-7xl mx-auto w-full px-6 md:px-12 py-16">
         <div className="flex flex-col lg:flex-row gap-12 items-center">
           <div className="flex flex-col gap-8 flex-1">
-            <span className="text-[#0f4b80] font-semibold tracking-wider uppercase text-sm">Welcome to Deepthi Hospitals</span>
+            <span className="text-[#0f4b80] font-semibold tracking-wider uppercase text-sm">Welcome to Sriramkrupa Clinic</span>
             <h1 className="text-slate-900 text-5xl md:text-6xl font-black leading-tight">
               Compassionate Care.<br />Advanced Medicine.<br />Trusted Doctors.
             </h1>
@@ -152,7 +152,7 @@ export default function HomePage() {
           <h2 className="text-slate-900 text-3xl font-bold mb-12 text-center">What Our Patients Say</h2>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { name: 'Arjun Verma', dept: 'Cardiac Dept', text: '"The care I received at Deepthi Hospitals was exceptional. The doctors were patient and the nursing staff was incredibly kind."' },
+              { name: 'Arjun Verma', dept: 'Cardiac Dept', text: '"The care I received at Sriramkrupa Clinic was exceptional. The doctors were patient and the nursing staff was incredibly kind."' },
               { name: 'Meera Krishnan', dept: 'General Health Check-up', text: '"Excellent facility with state-of-the-art diagnostic equipment. The booking process was seamless and wait times were minimal."' },
               { name: 'Sanjay Rawat', dept: 'Orthopedics', text: '"During my surgery, I felt I was in very safe hands. The post-operative care was thorough. Thank you to the entire orthopedic team."' },
             ].map(t => (

@@ -43,7 +43,7 @@ export default function HmsPortalPage() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white mb-6">HMS Staff Portal</h1>
           <p className="text-lg sm:text-xl text-slate-200 max-w-2xl mx-auto leading-relaxed">
-            Select your role to access the Deepthi Hospitals Management System. Use your assigned credentials to log in.
+            Select your role to access the Sriramkrupa Clinic Management System. Use your assigned credentials to log in.
           </p>
         </div>
       </div>
@@ -85,8 +85,8 @@ export default function HmsPortalPage() {
           <div className="flex items-center gap-2 text-slate-600 text-sm">
             <span className="material-symbols-outlined text-lg">info</span>
             <span>Need access? Contact the IT Department at{' '}
-              <a href="mailto:it@deepthihospitals.com" className="text-[#0f4b80] font-semibold hover:underline">
-                it@deepthihospitals.com
+              <a href="mailto:it@sriramkrupaclinic.com" className="text-[#0f4b80] font-semibold hover:underline">
+                it@sriramkrupaclinic.com
               </a>
             </span>
           </div>
@@ -99,11 +99,11 @@ export default function HmsPortalPage() {
 
       <footer className="bg-white border-t border-slate-200 py-8 mt-auto">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="text-slate-500 text-sm">© 2024 Deepthi Hospitals Management System. All rights reserved.</p>
+          <p className="text-slate-500 text-sm">© 2024 Sriramkrupa Clinic Management System. All rights reserved.</p>
           <div className="flex gap-8">
             <Link to="/privacy" className="text-slate-500 hover:text-[#0f4b80] text-sm transition-colors">Privacy Policy</Link>
             <Link to="/terms" className="text-slate-500 hover:text-[#0f4b80] text-sm transition-colors">Terms of Use</Link>
-            <a href="mailto:it@deepthihospitals.com" className="text-slate-500 hover:text-[#0f4b80] text-sm transition-colors">Support Portal</a>
+            <a href="mailto:it@sriramkrupaclinic.com" className="text-slate-500 hover:text-[#0f4b80] text-sm transition-colors">Support Portal</a>
           </div>
         </div>
       </footer>

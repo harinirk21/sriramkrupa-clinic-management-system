@@ -1,4 +1,4 @@
-Deepthi Hospitals — Brand Colors
+Sriramkrupa Clinic — Brand Colors
 =================================
 
 Primary Medical Blue : #0F4C81
@@ -10,8 +10,6 @@ Text Dark            : #111827
 
 Logo Assets
 -----------
-/logo.svg          — Horizontal logo (light backgrounds)
-/logo-dark.svg     — Horizontal logo (navy background)
-/logo-white.svg    — Horizontal logo (black background)
-/logo-icon.svg     — Square app icon 192×192 (navy bg, rounded)
-/favicon.svg       — Favicon 32×32
+/sriramkrupa-clinic-logo.svg       — Horizontal logo (light backgrounds)
+/sriramkrupa-clinic-logo-white.svg — Horizontal logo (dark backgrounds)
+/sriramkrupa-clinic-mark.svg       — Clinic mark and favicon

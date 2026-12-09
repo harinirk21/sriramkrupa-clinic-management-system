@@ -1,4 +1,4 @@
-# Contributing to Deepthi Hospital Management System
+# Contributing to Sriramkrupa Clinic Management System
 
 Thank you for considering contributing to this project. This document outlines the guidelines for contributing.
 

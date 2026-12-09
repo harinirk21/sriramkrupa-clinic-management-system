@@ -42,9 +42,9 @@ function printAppointmentSlip({ appt, doctor, paid }) {
 <body>
   <div class="header">
     <div>
-      <div class="brand-name">Deepthi Hospitals</div>
+      <div class="brand-name">Sriramkrupa Clinic</div>
       <div class="brand-sub">Compassionate Care · Advanced Medicine</div>
-      <div class="brand-addr">Jubilee Hills, Hyderabad — 500033 | Tel: 1-800-DEEPTHI</div>
+      <div class="brand-addr">Jubilee Hills, Hyderabad — 500033 | Tel: +91 40 2355 6789</div>
     </div>
     <div class="slip-title">
       <h2>APPOINTMENT SLIP</h2>
@@ -76,9 +76,9 @@ function printAppointmentSlip({ appt, doctor, paid }) {
       </div>
     </div>
   </div>
-  <div class="notice">⚠ Please arrive <strong>15 minutes early</strong>. Carry a valid photo ID and this slip. For queries call <strong>1-800-DEEPTHI</strong>.</div>
+  <div class="notice">⚠ Please arrive <strong>15 minutes early</strong>. Carry a valid photo ID and this slip. For queries call <strong>+91 40 2355 6789</strong>.</div>
   <div class="footer">
-    <p>Deepthi Hospitals · Jubilee Hills, Hyderabad · help@deepthihospitals.com</p>
+    <p>Sriramkrupa Clinic · Jubilee Hills, Hyderabad · help@sriramkrupaclinic.com</p>
     <p>Printed on ${new Date().toLocaleString('en-IN')}</p>
   </div>
 </body>
@@ -148,7 +148,7 @@ export default function AppointmentConfirmationPage() {
                   `SUMMARY:Appointment — ${appt.doctorName}`,
                   `DTSTART:${appt.date.replace(/-/g, '')}T090000`,
                   `DTEND:${appt.date.replace(/-/g, '')}T100000`,
-                  'LOCATION:Deepthi Hospitals, Jubilee Hills, Hyderabad',
+                  'LOCATION:Sriramkrupa Clinic, Jubilee Hills, Hyderabad',
                   `DESCRIPTION:${appt.department} consultation`,
                   'END:VEVENT', 'END:VCALENDAR',
                 ].join('\r\n')
@@ -230,7 +230,7 @@ export default function AppointmentConfirmationPage() {
             <div className="flex items-start gap-3 mb-4">
               <span className="material-symbols-outlined text-[#0f4b80] mt-0.5">location_on</span>
               <div>
-                <p className="font-bold text-slate-900 text-sm">Deepthi Hospitals Main Wing</p>
+                <p className="font-bold text-slate-900 text-sm">Sriramkrupa Clinic</p>
                 <p className="text-slate-500 text-xs mt-0.5">Block B, 4th Floor, Health City, Jubilee Hills,<br />Hyderabad - 500033</p>
               </div>
             </div>
@@ -271,9 +271,9 @@ export default function AppointmentConfirmationPage() {
         {/* ── Footer note ── */}
         <p className="text-center text-slate-400 text-sm pb-4">
           Need help? Contact our support at{' '}
-          <a href="tel:18003337834" className="text-[#0f4b80] font-semibold hover:underline">1-800-DEEPTHI</a>
+          <a href="tel:+914023556789" className="text-[#0f4b80] font-semibold hover:underline">+91 40 2355 6789</a>
           {' '}or email{' '}
-          <a href="mailto:help@deepthihospitals.com" className="text-[#0f4b80] font-semibold hover:underline">help@deepthihospitals.com</a>
+          <a href="mailto:help@sriramkrupaclinic.com" className="text-[#0f4b80] font-semibold hover:underline">help@sriramkrupaclinic.com</a>
         </p>
       </div>
     </div>

@@ -135,7 +135,7 @@ export default function BookAppointmentPage() {
       key: import.meta.env.VITE_RAZORPAY_KEY_ID || '',
       amount: fee * 100,
       currency: 'INR',
-      name: 'Deepthi Hospitals',
+      name: 'Sriramkrupa Clinic',
       description: `Consultation — ${selectedDoctor?.name}`,
       order_id: savedOrder?.order_id || undefined,
       handler: (response) => {
@@ -215,7 +215,7 @@ export default function BookAppointmentPage() {
               <div className="mt-6 pt-4 border-t border-slate-100">
                 <div className="bg-slate-50 p-4 rounded-lg">
                   <p className="text-xs font-medium text-slate-500 mb-1">Need help?</p>
-                  <p className="text-sm font-semibold">Call 1-800-DEEPTHI</p>
+                  <p className="text-sm font-semibold">Call +91 40 2355 6789</p>
                   <p className="text-xs text-slate-400 mt-1">Available 24/7</p>
                 </div>
               </div>

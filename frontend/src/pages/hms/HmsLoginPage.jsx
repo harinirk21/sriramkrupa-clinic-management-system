@@ -114,7 +114,7 @@ export default function HmsLoginPage({ role = 'admin' }) {
             <Link to="/hms" className="hidden sm:flex items-center gap-2 px-4 py-2 bg-[#0f4b80]/10 text-[#0f4b80] rounded-lg text-sm font-semibold hover:bg-[#0f4b80]/20 transition-colors">
               Back to Portal
             </Link>
-            <a href="mailto:it@deepthihospitals.com"
+            <a href="mailto:it@sriramkrupaclinic.com"
               className="bg-[#0f4b80] hover:bg-[#0f4b80]/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all shadow-sm">
               Contact Support
             </a>

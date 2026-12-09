@@ -21,6 +21,8 @@ build/
 htmlcov/
 .coverage
 coverage.xml
+.venv/
+*.backup
 
 # ── Logs ─────────────────────────────────────────────────────────────────────
 logs/

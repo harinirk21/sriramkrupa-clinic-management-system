@@ -80,7 +80,7 @@ export default function LoginPage() {
                   <span className="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">mail</span>
                   <input {...register('identifier')}
                     className="w-full pl-12 pr-4 py-3.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-900 focus:ring-2 focus:ring-[#0f4b80]/20 focus:border-[#0f4b80] outline-none transition-all placeholder:text-slate-400"
-                    placeholder="e.g. arjun@deepthi.com" />
+                    placeholder="e.g. you@example.com" />
                 </div>
                 {errors.identifier && <p className="text-red-500 text-xs">{errors.identifier.message}</p>}
               </div>
@@ -113,7 +113,7 @@ export default function LoginPage() {
 
             <div className="mt-6 text-center">
               <p className="text-slate-600 text-sm">
-                New to Deepthi Hospitals?{' '}
+                New to Sriramkrupa Clinic?{' '}
                 <Link to="/register" className="font-bold text-[#0f4b80] hover:underline">Create an account</Link>
               </p>
               <p className="text-xs text-slate-400 mt-3">Demo: arjun@deepthi.com / password123</p>
@@ -123,7 +123,7 @@ export default function LoginPage() {
       </main>
 
       <footer className="px-6 py-6 bg-white border-t border-slate-100 text-center text-slate-500 text-sm">
-        © 2024 Deepthi Hospitals. All rights reserved.
+        © 2024 Sriramkrupa Clinic. All rights reserved.
       </footer>
     </div>
   )

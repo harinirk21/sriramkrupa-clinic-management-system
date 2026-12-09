@@ -2,7 +2,7 @@ import { useState } from 'react'
 import toast from 'react-hot-toast'
 
 const NOTIFICATIONS = [
-  { id: 1, group: 'Today', icon: 'calendar_today', color: 'bg-[#0F4C81]/10 text-[#0F4C81]', title: 'Appointment Reminder', desc: 'Your appointment with Dr. Deepthi K. is tomorrow at 10:30 AM.', time: '2 hours ago', read: false },
+  { id: 1, group: 'Today', icon: 'calendar_today', color: 'bg-[#0F4C81]/10 text-[#0F4C81]', title: 'Appointment Reminder', desc: 'Your appointment at Sriramkrupa Clinic is tomorrow at 10:30 AM.', time: '2 hours ago', read: false },
   { id: 2, group: 'Today', icon: 'lab_profile', color: 'bg-green-100 text-green-600', title: 'Lab Report Ready', desc: 'Your CBC + Lipid Profile report is now available for download.', time: '5 hours ago', read: false },
   { id: 3, group: 'This Week', icon: 'medication', color: 'bg-violet-100 text-violet-600', title: 'Prescription Renewed', desc: 'Dr. Deepthi K. has renewed your Sumatriptan prescription.', time: '2 days ago', read: true },
   { id: 4, group: 'This Week', icon: 'payments', color: 'bg-orange-100 text-orange-600', title: 'Invoice Due', desc: 'Invoice INV-8819 for ₹4,500 is due. Please clear the payment.', time: '3 days ago', read: true },

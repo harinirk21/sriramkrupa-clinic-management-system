@@ -6,7 +6,7 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
-    APP_NAME: str = "Deepthi Hospitals"
+    APP_NAME: str = "Sriramkrupa Clinic Management System"
     ENVIRONMENT: str = "development"
     DEBUG: bool = True
 

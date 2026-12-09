@@ -36,7 +36,7 @@ export default function ContactPage() {
               {[
                 { icon: 'location_on', title: 'Address', value: '123 Health Ave, Medical District, City Name, State 560001' },
                 { icon: 'phone', title: 'Phone', value: '+91 80 4567 8900' },
-                { icon: 'mail', title: 'Email', value: 'info@deepthihospitals.com' },
+                { icon: 'mail', title: 'Email', value: 'info@sriramkrupaclinic.com' },
                 { icon: 'schedule', title: 'Working Hours', value: 'Mon–Sat: 8:00 AM – 8:00 PM\nEmergency: 24/7' },
               ].map(item => (
                 <div key={item.title} className="flex gap-4">

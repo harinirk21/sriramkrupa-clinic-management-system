@@ -1,6 +1,6 @@
 # Deployment Guide
 
-Step-by-step instructions for deploying Deepthi Hospitals Management Platform to production.  
+Step-by-step instructions for deploying Sriramkrupa Clinic Management System to production.
 **Stack:** React + Vite → Vercel · FastAPI + PostgreSQL → Render · Payments → Razorpay Test Mode
 
 ---
@@ -77,7 +77,7 @@ You need the repository pushed to GitHub before starting.
    | `ALGORITHM` | `HS256` |
    | `ACCESS_TOKEN_EXPIRE_MINUTES` | `480` |
    | `REFRESH_TOKEN_EXPIRE_MINUTES` | `43200` |
-   | `APP_NAME` | `Deepthi Hospitals` |
+   | `APP_NAME` | `Sriramkrupa Clinic Management System` |
    | `ENVIRONMENT` | `production` |
    | `DEBUG` | `False` |
    | `ALLOWED_ORIGINS` | `https://your-app.vercel.app` (update after Vercel deploy) |
@@ -216,7 +216,7 @@ ACCESS_TOKEN_EXPIRE_MINUTES=480
 REFRESH_TOKEN_EXPIRE_MINUTES=43200
 
 # App
-APP_NAME=Deepthi Hospitals
+APP_NAME=Sriramkrupa Clinic Management System
 ENVIRONMENT=production
 DEBUG=False
 
@@ -287,7 +287,7 @@ Run through this checklist after deploying:
 
 ```
 GET https://deepthi-backend.onrender.com/
-→ {"message": "Deepthi Hospitals API is running"}
+→ {"message": "Sriramkrupa Clinic Management System API is running"}
 
 GET https://deepthi-backend.onrender.com/docs
 → Swagger UI loads with all endpoints

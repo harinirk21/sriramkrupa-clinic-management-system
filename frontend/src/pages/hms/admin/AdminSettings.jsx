@@ -3,8 +3,8 @@ import toast from 'react-hot-toast'
 
 export default function AdminSettings() {
   const [settings, setSettings] = useState({
-    hospitalName: 'Deepthi Hospitals',
-    email: 'admin@deepthihospitals.com',
+    hospitalName: 'Sriramkrupa Clinic',
+    email: 'admin@sriramkrupaclinic.com',
     phone: '+91 80 4567 8900',
     address: '123 Health Ave, Medical District, City Name, State 560001',
     emergencyLine: '1066',

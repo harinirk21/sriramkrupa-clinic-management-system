@@ -5,7 +5,6 @@
 import hmac as hmac_module
 import hashlib
 import json
-import razorpay
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func
@@ -96,98 +95,3 @@ async def cancel_appointment(appt_id: int, db: AsyncSession = Depends(get_db), _
 
 
 
-# ── Payment endpoints ────────────────────────────────────────────────────────
-def _gen_bill_number() -> str:
-    return f"BILL-{datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S')}"
-
-
-class ApptPayVerify(BaseModel):
-    razorpay_order_id: str
-    razorpay_payment_id: str
-    razorpay_signature: str
-
-
-@router.post("/{appt_id}/pay", tags=["Payments"])
-async def create_appointment_order(
-    appt_id: int,
-    db: AsyncSession = Depends(get_db),
-    current_user: User = Depends(get_current_user),
-):
-    """Create a Razorpay order for appointment consultation fee."""
-    result = await db.execute(select(Appointment).where(Appointment.id == appt_id))
-    appt = result.scalar_one_or_none()
-    if not appt:
-        raise HTTPException(status_code=404, detail="Appointment not found")
-
-    if not settings.RAZORPAY_KEY_ID or settings.RAZORPAY_KEY_ID == "rzp_test_REPLACE_ME":
-        raise HTTPException(status_code=503, detail="Payment gateway not configured")
-
-    # Check if already has a paid bill
-    bill_result = await db.execute(select(Bill).where(Bill.appointment_id == appt_id, Bill.status == "PAID"))
-    if bill_result.scalar_one_or_none():
-        raise HTTPException(status_code=400, detail="Appointment fee already paid")
-
-    # Use fee from notes or default 500
-    fee = 500.0
-    try:
-        if appt.notes and "fee:" in appt.notes:
-            fee = float(appt.notes.split("fee:")[1].split()[0])
-    except Exception:
-        pass
-
-    client = razorpay.Client(auth=(settings.RAZORPAY_KEY_ID, settings.RAZORPAY_KEY_SECRET))
-    order = client.order.create({
-        "amount": int(fee * 100),
-        "currency": "INR",
-        "receipt": f"APPT-{appt_id}",
-        "notes": {"appt_id": str(appt_id), "patient_id": str(appt.patient_id)},
-    })
-
-    return {
-        "order_id": order["id"],
-        "amount": int(fee * 100),
-        "currency": "INR",
-        "fee": fee,
-        "key_id": settings.RAZORPAY_KEY_ID,
-    }
-
-
-@router.post("/{appt_id}/pay/verify", tags=["Payments"])
-async def verify_appointment_payment(
-    appt_id: int,
-    data: ApptPayVerify,
-    db: AsyncSession = Depends(get_db),
-    current_user: User = Depends(get_current_user),
-):
-    """Verify payment and create a PAID bill for the appointment."""
-    result = await db.execute(select(Appointment).where(Appointment.id == appt_id))
-    appt = result.scalar_one_or_none()
-    if not appt:
-        raise HTTPException(status_code=404, detail="Appointment not found")
-
-    body = f"{data.razorpay_order_id}|{data.razorpay_payment_id}"
-    expected = hmac_module.new(
-        settings.RAZORPAY_KEY_SECRET.encode(), body.encode(), hashlib.sha256
-    ).hexdigest()
-    if not hmac_module.compare_digest(expected, data.razorpay_signature):
-        raise HTTPException(status_code=400, detail="Payment verification failed")
-
-    # Create a PAID bill for this appointment
-    fee = 500.0
-    bill = Bill(
-        patient_id=appt.patient_id,
-        appointment_id=appt_id,
-        bill_number=_gen_bill_number(),
-        items=json.dumps([{"name": "Consultation Fee", "amount": fee}]),
-        subtotal=fee,
-        tax=0.0,
-        total=fee,
-        status="PAID",
-        payment_method="RAZORPAY",
-        paid_at=datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-    )
-    db.add(bill)
-    appt.status = "CONFIRMED"
-    await db.commit()
-    await db.refresh(bill)
-    return {"status": "ok", "bill_number": bill.bill_number, "appt_status": appt.status}

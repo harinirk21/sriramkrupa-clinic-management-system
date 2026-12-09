@@ -83,7 +83,7 @@ export default function ReceptionBilling() {
           key: RAZORPAY_KEY || order.key_id,
           amount: order.amount,
           currency: order.currency || 'INR',
-          name: 'Deepthi Hospitals',
+          name: 'Sriramkrupa Clinic',
           description: inv.desc,
           order_id: order.order_id,
           prefill: { name: inv.patientName },

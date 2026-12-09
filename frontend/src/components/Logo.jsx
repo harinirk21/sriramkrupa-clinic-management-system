@@ -1,28 +1,28 @@
 /**
- * Logo component — Deepthi Hospitals
+ * Logo component — Sriramkrupa Clinic
  *
  * variant:
- *   'default'  → horizontal logo, transparent bg  (logo.svg-removebg-preview.png)
- *   'dark'     → horizontal logo, dark variant    (logo-dark.svg-removebg-preview.png)
- *   'white'    → white version                    (logo-white.svg-removebg-preview.png)
- *   'icon'     → square icon mark                 (logo-icon.svg-removebg-preview.png)
- *   'favicon'  → favicon mark                     (favicon.svg-removebg-preview.png)
+ *   'default'  → horizontal logo on light backgrounds
+ *   'dark'     → horizontal logo on dark backgrounds
+ *   'white'    → white horizontal logo
+ *   'icon'     → square clinic mark
+ *   'favicon'  → clinic mark
  *
  * height: px (default 40)
  */
 export default function Logo({ variant = 'default', height = 40, className = '' }) {
   const MAP = {
-    default: '/logo.svg-removebg-preview.png',
-    dark:    '/logo-dark.svg-removebg-preview.png',
-    white:   '/logo-white.svg-removebg-preview.png',
-    icon:    '/logo-icon.svg-removebg-preview.png',
-    favicon: '/favicon.svg-removebg-preview.png',
+    default: '/sriramkrupa-clinic-logo.svg',
+    dark:    '/sriramkrupa-clinic-logo-white.svg',
+    white:   '/sriramkrupa-clinic-logo-white.svg',
+    icon:    '/sriramkrupa-clinic-mark.svg',
+    favicon: '/sriramkrupa-clinic-mark.svg',
   }
 
   return (
     <img
       src={MAP[variant] ?? MAP.default}
-      alt="Deepthi Hospitals"
+      alt="Sriramkrupa Clinic"
       style={{ height: `${height}px`, width: 'auto', display: 'block', objectFit: 'contain' }}
       className={className}
     />

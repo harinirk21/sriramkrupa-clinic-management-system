@@ -2,7 +2,7 @@ import Navbar from '../components/Navbar.jsx'
 import Footer from '../components/Footer.jsx'
 import { Link } from 'react-router-dom'
 
-// Deepthi Hospitals — Jubilee Hills, Hyderabad
+// Sriramkrupa Clinic — Jubilee Hills, Hyderabad
 const HOSPITAL_LAT = 17.4318
 const HOSPITAL_LNG = 78.4071
 const MAP_EMBED = `https://maps.google.com/maps?q=17.4318,78.4071&t=&z=15&ie=UTF8&iwloc=&output=embed`
@@ -184,7 +184,7 @@ export default function EmergencyPage() {
         <section id="map" className="max-w-7xl mx-auto px-6 md:px-12 py-20">
           <div className="text-center mb-10">
             <h2 className="text-3xl font-black text-slate-900">Find Us</h2>
-            <p className="text-slate-500 mt-2">Deepthi Hospitals — Jubilee Hills, Hyderabad</p>
+            <p className="text-slate-500 mt-2">Sriramkrupa Clinic — Jubilee Hills, Hyderabad</p>
           </div>
           <div className="grid lg:grid-cols-5 gap-8 items-start">
             {/* Address card */}
@@ -195,7 +195,7 @@ export default function EmergencyPage() {
                     <span className="material-symbols-outlined text-red-600">location_on</span>
                   </div>
                   <div>
-                    <p className="font-bold text-slate-900">Deepthi Hospitals Main Wing</p>
+                    <p className="font-bold text-slate-900">Sriramkrupa Clinic</p>
                     <p className="text-slate-500 text-sm mt-1">Block B, 4th Floor, Health City,<br />Jubilee Hills, Hyderabad — 500033</p>
                   </div>
                 </div>
@@ -239,7 +239,7 @@ export default function EmergencyPage() {
             {/* Map */}
             <div className="lg:col-span-3 rounded-2xl overflow-hidden border border-slate-200 shadow-sm h-[420px] relative">
               <iframe
-                title="Deepthi Hospitals Location"
+                title="Sriramkrupa Clinic Location"
                 src={MAP_EMBED}
                 width="100%"
                 height="100%"

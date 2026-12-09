@@ -9,18 +9,18 @@ const LEADERSHIP = [
   { name: 'Dr. James Wilson', role: 'Chief of Surgery', img: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=300&h=300&fit=crop&crop=face' },
 ]
 
-const ACCREDITATIONS = [
-  { icon: 'verified', label: 'JCI Accredited' },
-  { icon: 'workspace_premium', label: 'NABH Certified' },
-  { icon: 'military_tech', label: 'ISO 9001:2015' },
-  { icon: 'emoji_events', label: 'NABL Accredited' },
+const CARE_COMMITMENTS = [
+  { icon: 'health_and_safety', label: 'Patient Safety' },
+  { icon: 'volunteer_activism', label: 'Compassionate Care' },
+  { icon: 'verified_user', label: 'Ethical Practice' },
+  { icon: 'trending_up', label: 'Continuous Improvement' },
 ]
 
 const FACILITIES = [
-  { img: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&h=400&fit=crop', label: 'Advanced ICU' },
-  { img: 'https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=600&h=400&fit=crop', label: 'Diagnostic Lab' },
-  { img: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&h=400&fit=crop', label: 'Operation Theatre' },
-  { img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop', label: 'Patient Rooms' },
+  { img: 'https://images.unsplash.com/photo-1516549655169-df83a0774514?w=600&h=400&fit=crop', label: 'Consultation Rooms' },
+  { img: 'https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=600&h=400&fit=crop', label: 'Diagnostic Services' },
+  { img: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&h=400&fit=crop', label: 'Preventive Care' },
+  { img: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop', label: 'Patient Support' },
 ]
 
 export default function AboutPage() {
@@ -33,7 +33,7 @@ export default function AboutPage() {
         <section className="relative h-[480px] md:h-[560px] overflow-hidden">
           <img
             src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1600&h=700&fit=crop"
-            alt="Deepthi Hospitals"
+            alt="Sriramkrupa Clinic"
             className="absolute inset-0 w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-linear-to-r from-[#0a2e50]/90 via-[#0f4b80]/70 to-transparent" />
@@ -43,7 +43,7 @@ export default function AboutPage() {
               Excellence in Care,<br />Healing with Compassion
             </h1>
             <p className="text-white/75 mt-4 text-base md:text-lg max-w-xl leading-relaxed">
-              A legacy of medical leadership and patient-first healthcare serving our community for over 25 years.
+              Sriramkrupa Clinic is here to make healthcare personal, clear, and accessible for our community.
             </p>
           </div>
         </section>
@@ -54,34 +54,24 @@ export default function AboutPage() {
             <div>
               <p className="text-[#0f4b80] text-xs font-bold uppercase tracking-widest mb-3">Our Story</p>
               <h2 className="text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-6">
-                Providing world-class healthcare since 1998
+                Thoughtful care, centered around you
               </h2>
               <p className="text-slate-600 leading-relaxed mb-4">
-                Deepthi Hospitals began with a simple vision: to bridge the gap between advanced medical technology and personalised patient care. What started as a modest clinic that has now evolved into a premier multi-speciality institution.
+                Sriramkrupa Clinic is committed to making quality healthcare personal, accessible, and centered around each patient's needs.
               </p>
               <p className="text-slate-600 leading-relaxed mb-8">
-                Our journey has been defined by continuous innovation and an unwavering commitment to medical ethics. We take pride in our team of world-renowned specialists and our state-of-the-art diagnostic facilities that help us save lives every day.
+                Our team brings together experienced healthcare professionals who work with compassion, integrity, and attention to detail at every step of care.
               </p>
-              <div className="flex gap-10">
-                <div>
-                  <p className="text-3xl font-black text-[#0f4b80]">500+</p>
-                  <p className="text-slate-500 text-sm mt-1">Expert Doctors</p>
-                </div>
-                <div>
-                  <p className="text-3xl font-black text-[#0f4b80]">1M+</p>
-                  <p className="text-slate-500 text-sm mt-1">Patients Served</p>
-                </div>
-              </div>
             </div>
             <div className="relative">
               <img
                 src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=700&h=500&fit=crop"
-                alt="Hospital interior"
+                alt="Clinic care space"
                 className="rounded-2xl shadow-2xl w-full object-cover h-[380px]"
               />
               <div className="absolute -bottom-6 -left-6 bg-[#0f4b80] text-white rounded-2xl p-5 shadow-xl">
-                <p className="text-3xl font-black">25+</p>
-                <p className="text-white/80 text-sm">Years of Excellence</p>
+                <p className="text-3xl font-black">Care</p>
+                <p className="text-white/80 text-sm">Centered on you</p>
               </div>
             </div>
           </div>
@@ -106,7 +96,7 @@ export default function AboutPage() {
                 </div>
                 <h3 className="text-xl font-black text-slate-900 mb-3">Our Vision</h3>
                 <p className="text-slate-600 leading-relaxed">
-                  To be the regional standard for patient-centric healthcare where clinical outcomes lead autonomously, and team members thrive in a hospital affiliated with dignity and care.
+                  To provide trusted, patient-centered healthcare where every person is treated with dignity and care.
                 </p>
               </div>
             </div>
@@ -141,9 +131,9 @@ export default function AboutPage() {
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="flex items-end justify-between mb-10">
               <div>
-                <h2 className="text-3xl md:text-4xl font-black text-white">World-Class Facilities</h2>
+                <h2 className="text-3xl md:text-4xl font-black text-white">Clinic Care & Services</h2>
                 <p className="text-white/60 mt-2 max-w-md">
-                  Equipped with ultra-modern medical and patient-centric amenities for a first-class healing environment.
+                  A welcoming, supportive environment for every step of your care.
                 </p>
               </div>
               <Link to="/departments"
@@ -176,12 +166,12 @@ export default function AboutPage() {
         {/* ── Accreditations ── */}
         <section className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-6 md:px-12 text-center">
-            <h2 className="text-3xl font-black text-slate-900 mb-3">Global Accreditations & Quality Standards</h2>
+            <h2 className="text-3xl font-black text-slate-900 mb-3">Our Care Commitments</h2>
             <p className="text-slate-500 mb-12 max-w-xl mx-auto">
-              Recognised by leading international and national healthcare accreditation bodies.
+              Our approach is grounded in respectful, safe, and compassionate care.
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              {ACCREDITATIONS.map(a => (
+              {CARE_COMMITMENTS.map(a => (
                 <div key={a.label} className="flex flex-col items-center gap-3 p-6 rounded-2xl border border-slate-100 hover:border-[#0f4b80]/20 hover:shadow-md transition-all">
                   <div className="w-14 h-14 bg-[#0f4b80]/10 rounded-full flex items-center justify-center">
                     <span className="material-symbols-outlined text-[#0f4b80] text-2xl">{a.icon}</span>
@@ -196,7 +186,7 @@ export default function AboutPage() {
         {/* ── CTA ── */}
         <section className="bg-[#0f4b80] py-16">
           <div className="max-w-4xl mx-auto px-6 text-center">
-            <h2 className="text-3xl font-black text-white mb-3">Ready to experience the Deepthi difference?</h2>
+            <h2 className="text-3xl font-black text-white mb-3">Care that puts you first at Sriramkrupa Clinic</h2>
             <p className="text-white/70 mb-8">Book an appointment today and take the first step towards better health.</p>
             <Link to="/book-appointment"
               className="inline-flex items-center gap-2 bg-white text-[#0f4b80] font-black px-8 py-4 rounded-xl hover:opacity-90 transition-opacity shadow-lg">
